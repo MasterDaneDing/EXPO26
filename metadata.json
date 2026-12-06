@@ -1,0 +1,6 @@
+{
+  "name": "Let's learn about Tung Chung Catholic School!",
+  "description": "An interactive picture storybook where students create their own character, explore Tung Chung Catholic School, dance on the finale stage, and save or share a PDF storybook with QR code.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
